@@ -1,0 +1,2 @@
+rem g++ -Ofast -march=native -flto -DNDEBUG -fopenmp xornet.cpp -o xornet 
+x86_64-w64-mingw32-gcc -Os -s -ffreestanding -nostdlib -fno-stack-protector -fno-ident -fno-asynchronous-unwind-tables -fno-unwind-tables -ffunction-sections -fdata-sections -fmerge-all-constants -Wl,--gc-sections -Wl,--entry=mainCRTStartup -Wl,--subsystem,console -Wl,--file-alignment,512 -Wl,--section-alignment,4096 -Wl,--disable-reloc-section -Wl,--strip-all xornet_win.c -o xornet_win.exe -lkernel32
